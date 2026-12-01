@@ -1,22 +1,13 @@
-- 👋 Hi, I’m @VerrenNox Engineer and Data Scientist
-  for SOCprime in Data threat. I will be list only two
-  types of repositories here. Patchwork and Remediation.
+👋 Hallo, ich bin @Lubeckk, Ingenieur und Data Scientist im Bereich SOC-Datenbedrohungen. Ich werde hier nur zwei Arten von Repositories auflisten: Patchwork und Remediation.
 
-- 👀 I’m interested in all the Metrics and Technology. 
+👀 Ich interessiere mich für alle Kennzahlen und Technologien.
 
-- 🌱 I’m currently learning as Ai learns from technology and grows in
- an Holonomy.
+🌱 Ich lerne gerade, wie KI von Technologie lernt und in einer Holonomie wächst.
 
-- 💞️ I’m looking to collaborate on discussing more binary
- in Metadata also in creating Metadata annotations. 
+💞️ Ich würde gerne mit anderen zusammenarbeiten, um mehr Binärdaten in Metadaten zu diskutieren und auch bei der Erstellung von Metadaten-Annotationen mitzuwirken.
 
-- 📫 How to reach me. Message me at https://bsky.app/profile/ananox.bsky.social
- 
-- 😄 Pronouns: He/ Him/ Non -Pronouns: Dude
-  
-- ⚡ Fun fact: I like seeing environmental spatials
+📫 So erreichen Sie mich: Schreiben Sie mir eine Nachricht über https://bsky.app/profile/ananox.bsky.social
 
-<!---
-VerrenNox/VerrenNox is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+😄 Pronomen: Er/Ihm/ Nicht-Pronomen: Kumpel
+
+⚡ Interessante Tatsache: Ich mag es, räumliche Umgebungsdarstellungen zu sehen.
